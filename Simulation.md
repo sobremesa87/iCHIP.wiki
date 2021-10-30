@@ -11,9 +11,7 @@ char_schem_NMOS_vds.sch <br />
 char_schem_PMOS_vgs.sch <br />
 char_schem_PMOS_vds.sch <br />
 
-These schematics are part of the repository and can be found in the [resources](https://github.com/sobremesa87/iCHIP/tree/main/src/iCHIP/resources) folder.
-
-
+These schematics are part of the repository and can be found in the [resources](https://github.com/sobremesa87/iCHIP/tree/main/src/iCHIP/resources) folder. Running each simulation in turn will output a raw file. The 2 raw files corresponding to a given transistor type comprise the input needed for the characterisation object.
 
 # References
 [1] https://github.com/google/skywater-pdk <br />
