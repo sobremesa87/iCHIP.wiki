@@ -11,6 +11,10 @@ char_schem_NMOS_vds.sch <br />
 char_schem_PMOS_vgs.sch <br />
 char_schem_PMOS_vds.sch <br />
 
+These schematics are part of the repository and can be found in the [resources](https://github.com/sobremesa87/iCHIP/tree/main/src/iCHIP/resources) folder.
+
+
+
 # References
 [1] https://github.com/google/skywater-pdk <br />
 [2] http://opencircuitdesign.com/open_pdks/index.html
